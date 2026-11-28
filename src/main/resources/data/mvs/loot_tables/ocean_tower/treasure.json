@@ -173,7 +173,7 @@
               "destination": "mvs:on_jungle_tower_maps",
               "decoration": "red_x",
               "zoom": 3,
-              "search_radius": 2,
+              "search_radius": 8,
               "skip_existing_chunks": false
             },
             {
