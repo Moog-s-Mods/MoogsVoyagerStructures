@@ -281,7 +281,7 @@
               "destination": "mvs:on_jungle_tower_maps",
               "decoration": "jungle_temple",
               "zoom": 3,
-              "search_radius": 2,
+              "search_radius": 8,
               "skip_existing_chunks": false
             },
             {
@@ -303,7 +303,7 @@
               "destination": "#mvs:on_jungle_tower_maps",
               "decoration": "jungle_temple",
               "zoom": 3,
-              "search_radius": 2,
+              "search_radius": 8,
               "skip_existing_chunks": false
             },
             {
