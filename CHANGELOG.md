@@ -22,10 +22,12 @@
 - Large buildings and ruins no longer hang out over rivers and lakes
 - The bamboo cart no longer generates on water
 - Chests that couldn't be opened because of a block above them now open
+- The large warped tower no longer generates on steep hillsides
 
 ### Changed
 - Now requires Moog's Structure Lib 4.0.0 or newer
 - The floating island, the large warped tower and the benches now have themed loot
+- Prismarine houses now generate on any land, not only beaches
 
 ---
 
