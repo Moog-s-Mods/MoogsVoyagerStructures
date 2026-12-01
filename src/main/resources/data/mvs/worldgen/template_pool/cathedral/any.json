@@ -12,7 +12,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/corridors/corridor_1"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -25,7 +26,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/corridors/corridor_2"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -38,7 +40,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/corridors/corridor_3"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -51,7 +54,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/corridors/corridor_4"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -63,7 +67,8 @@
           "1.21-26.3": "mvs:1_21_0/cathedral/corridors/corridor_5"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -75,7 +80,8 @@
           "1.21-26.3": "mvs:1_21_0/cathedral/corridors/corridor_6"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -87,7 +93,8 @@
           "1.21-26.3": "mvs:1_21_0/cathedral/corridors/corridor_7"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -100,7 +107,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/special/corner_1"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -113,7 +121,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/special/corner_2"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -126,7 +135,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/special/corner_3"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -139,7 +149,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/special/corner_4"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -152,7 +163,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/special/dead_end_2"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -164,7 +176,8 @@
           "1.21-26.3": "mvs:1_21_0/cathedral/special/dead_end_3"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -177,7 +190,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/special/staircase_1"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -190,7 +204,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/special/staircase_2"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -202,7 +217,8 @@
           "1.21-26.3": "mvs:1_21_0/cathedral/special/staircase_3"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -215,7 +231,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/special/three_way_1"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -228,7 +245,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/special/three_way_2"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -241,7 +259,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/special/three_way_3"
         },
         "processors": "mvs:cathedral",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     },
     {
@@ -253,7 +272,8 @@
           "1.21-26.3": "mvs:1_21_0/cathedral/corridors/corridor_8"
         },
         "processors": "minecraft:empty",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     }
   ]

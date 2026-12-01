@@ -12,7 +12,8 @@
           "1.21.9-26.3": "mvs:1_21_9/cathedral/base/bottom"
         },
         "processors": "mvs:spawners/zombie",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": "none"
       }
     }
   ]
