@@ -9,6 +9,27 @@
       "offset": -1
     },
     {
+      "processor_type": "moogs_structures:pillar_processor",
+      "direction": "down",
+      "pillar_length": 48,
+      "pillar_trigger_and_replacements": [
+        {
+          "trigger": {
+            "Name": "minecraft:spruce_log",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          "replacement": {
+            "Name": "minecraft:spruce_log",
+            "Properties": {
+              "axis": "y"
+            }
+          }
+        }
+      ]
+    },
+    {
       "processor_type": "minecraft:rule",
       "rules": [
         {
