@@ -9,6 +9,7 @@
   - The Cartographer Tower's map chests can hold maps to the Cathedral, the Crystal, the Jungle Tower, the Red Tower and the Floating Islands
   - Book chests in houses can hold a map to the Cartographer Tower
   - Rich houses can hold a map to the Crystal, pillager chests one to the Red Tower, ponds one to the Ocean Tower, the Ocean Tower's treasure one to the Jungle Tower, and the Cathedral's rare chests one to the Large Floating Island
+- The railway station now has track running out from both ends, standing on wooden pillars where it crosses water
 
 ### Fixed
 - Enchanted loot in some chests can now roll treasure enchantments such as Mending, as it does on newer versions
