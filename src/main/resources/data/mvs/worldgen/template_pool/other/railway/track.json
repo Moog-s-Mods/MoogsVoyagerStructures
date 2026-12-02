@@ -3,7 +3,7 @@
   "fallback": "mvs:other/railway/track_end",
   "elements": [
     {
-      "weight": 6,
+      "weight": 3,
       "element": {
         "element_type": "moogs_structures:versioned_single_pool_element",
         "location": "mvs:1_20_5/railway/straight_16",
@@ -17,7 +17,49 @@
       }
     },
     {
-      "weight": 4,
+      "weight": 2,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mvs:1_20_5/railway/straight_16_one_lamp",
+        "locations": {
+          "1.20-1.20.2": "mvs:1_20_0/railway/straight_16_one_lamp",
+          "1.20.3-1.20.4": "mvs:1_20_3/railway/straight_16_one_lamp",
+          "1.20.5-1.20.6": "mvs:1_20_5/railway/straight_16_one_lamp"
+        },
+        "processors": "mvs:railway_track",
+        "projection": "terrain_matching"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mvs:1_20_5/railway/straight_16_no_lamp",
+        "locations": {
+          "1.20-1.20.2": "mvs:1_20_0/railway/straight_16_no_lamp",
+          "1.20.3-1.20.4": "mvs:1_20_3/railway/straight_16_no_lamp",
+          "1.20.5-1.20.6": "mvs:1_20_5/railway/straight_16_no_lamp"
+        },
+        "processors": "mvs:railway_track",
+        "projection": "terrain_matching"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mvs:1_20_5/railway/straight_16_broken_lamp",
+        "locations": {
+          "1.20-1.20.2": "mvs:1_20_0/railway/straight_16_broken_lamp",
+          "1.20.3-1.20.4": "mvs:1_20_3/railway/straight_16_broken_lamp",
+          "1.20.5-1.20.6": "mvs:1_20_5/railway/straight_16_broken_lamp"
+        },
+        "processors": "mvs:railway_track",
+        "projection": "terrain_matching"
+      }
+    },
+    {
+      "weight": 2,
       "element": {
         "element_type": "moogs_structures:versioned_single_pool_element",
         "location": "mvs:1_20_5/railway/straight_8",
@@ -25,6 +67,20 @@
           "1.20-1.20.2": "mvs:1_20_0/railway/straight_8",
           "1.20.3-1.20.4": "mvs:1_20_3/railway/straight_8",
           "1.20.5-1.20.6": "mvs:1_20_5/railway/straight_8"
+        },
+        "processors": "mvs:railway_track",
+        "projection": "terrain_matching"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mvs:1_20_5/railway/straight_8_no_lamp",
+        "locations": {
+          "1.20-1.20.2": "mvs:1_20_0/railway/straight_8_no_lamp",
+          "1.20.3-1.20.4": "mvs:1_20_3/railway/straight_8_no_lamp",
+          "1.20.5-1.20.6": "mvs:1_20_5/railway/straight_8_no_lamp"
         },
         "processors": "mvs:railway_track",
         "projection": "terrain_matching"
