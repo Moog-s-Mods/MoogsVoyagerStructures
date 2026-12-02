@@ -10,6 +10,7 @@
   - Book chests in houses can hold a map to the Cartographer Tower
   - Rich houses can hold a map to the Crystal, pillager chests one to the Red Tower, ponds one to the Ocean Tower, the Ocean Tower's treasure one to the Jungle Tower, and the Cathedral's rare chests one to the Large Floating Island
 - The Cartographer Tower's map chest now always holds a blank map
+- The railway station now has track running out from both ends, standing on wooden pillars where it crosses water
 
 ### Fixed
 - Chests on Minecraft 26.3 now give full stacks and enchanted items, the same as on older versions
