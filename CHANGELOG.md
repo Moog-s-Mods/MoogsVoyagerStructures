@@ -2,7 +2,7 @@
 
 ---
 
-## [5.1.4]
+## [5.2.0]
 
 ### Added
 - Chests can hold maps that lead to the rarest Voyager structures
