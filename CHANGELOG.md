@@ -11,6 +11,7 @@
   - Rich houses can hold a map to the Crystal, pillager chests one to the Red Tower, ponds one to the Ocean Tower, the Ocean Tower's treasure one to the Jungle Tower, and the Cathedral's rare chests one to the Large Floating Island
 - The Cartographer Tower's map chest now always holds a blank map
 - The railway station now has track running out from both ends, standing on wooden pillars where it crosses water
+- Added advancements for finding Voyager Structures landmarks, from the Cartographer's Tower and the Cathedral to the Ocean Tower and the floating islands
 
 ### Fixed
 - Chests on Minecraft 26.3 now give full stacks and enchanted items, the same as on older versions
@@ -24,7 +25,7 @@
 - The large warped tower no longer generates on steep hillsides
 
 ### Changed
-- Now requires Moog's Structure Lib 4.0.0 or newer
+- Now requires Moog's Structure Lib 4.1.0 or newer
 - The floating island, the large warped tower and the benches now have themed loot
 - Warped houses are a little more common
 - Prismarine houses now generate on any land, not only beaches
