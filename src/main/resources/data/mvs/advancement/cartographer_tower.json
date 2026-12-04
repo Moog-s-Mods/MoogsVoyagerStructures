@@ -1,0 +1,43 @@
+{
+  "parent": "mvs:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:filled_map"
+    },
+    "title": {
+      "translate": "advancements.mvs.cartographer_tower.title",
+      "fallback": "Map quest"
+    },
+    "description": {
+      "translate": "advancements.mvs.cartographer_tower.description",
+      "fallback": "Climb the Cartographer's Tower"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "cartographer_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:cartographer_tower"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "cartographer_tower"
+    ]
+  ]
+}

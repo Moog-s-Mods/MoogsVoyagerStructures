@@ -1,0 +1,2236 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:compass"
+    },
+    "title": {
+      "translate": "advancements.mvs.root.title",
+      "fallback": "Moog's Voyager Structures"
+    },
+    "description": {
+      "translate": "advancements.mvs.root.description",
+      "fallback": "Discover one of Moog's Voyager Structures"
+    },
+    "background": "minecraft:gui/advancements/backgrounds/adventure",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "acacia_log_pile": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:acacia_log_pile"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "acacia_tree": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:acacia_tree"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "acacia_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:acacia_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "azelea_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:azelea_house"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "barn": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:barn"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "beach_bar": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:beach_bar"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "bee_dome": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:bee_dome"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "bench": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:bench"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "big_oak_tree": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:big_oak_tree"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "birch_log_pile": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:birch_log_pile"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "birch_tree": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:birch_tree"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "birch_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:birch_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "blue_stall": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:blue_stall"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "boulder": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:boulder"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "campsite": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:campsite"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "cart": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:cart"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "cartographer_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:cartographer_tower"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "castle_ruins": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:castle_ruins"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "cathedral": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:cathedral"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "cherry_tree": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:cherry_tree"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "crimson_enchanting_table": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:crimson_enchanting_table"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "crystal": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:crystal"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dark_oak_log_pile": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:dark_oak_log_pile"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dark_oak_tree": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:dark_oak_tree"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dark_oak_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:dark_oak_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dead_tree_acacia": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:dead_tree_acacia"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dead_tree_birch": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:dead_tree_birch"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dead_tree_cherry": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:dead_tree_cherry"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dead_tree_dark_oak": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:dead_tree_dark_oak"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dead_tree_jungle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:dead_tree_jungle"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dead_tree_mangrove": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:dead_tree_mangrove"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dead_tree_oak": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:dead_tree_oak"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dead_tree_spruce": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:dead_tree_spruce"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "deepslate_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:deepslate_house"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "desert_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:desert_house"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "desert_pump": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:desert_pump"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "desert_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:desert_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "diorite_and_deepslate_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:diorite_and_deepslate_house"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "diorite_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:diorite_tower"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "duck": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:duck"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "fire_camp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:fire_camp"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "floating_islands": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:floating_islands"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "flower_hole": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:flower_hole"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "fox_hut": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:fox_hut"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "gallows": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:gallows"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "haystack": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:haystack"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "horse_campsite": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:horse_campsite"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "horse_pen": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:horse_pen"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:house"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "jungle_log_pile": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:jungle_log_pile"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "jungle_palm_tree": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:jungle_palm_tree"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "jungle_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:jungle_tower"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "jungle_tree": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:jungle_tree"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "jungle_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:jungle_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "lamp_chest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:lamp_chest"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "large_cart_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:large_cart_1"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "large_cart_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:large_cart_2"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "large_floating_island": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:large_floating_island"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "large_mushroom": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:large_mushroom"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "large_warped_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:large_warped_tower"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "lecturn_garden": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:lecturn_garden"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "lil_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:lil_house"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "log_ruin": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:log_ruin"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_bamboo_cart": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:medium_bamboo_cart"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_igloo_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:medium_igloo_1"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_igloo_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:medium_igloo_2"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_oak_lantern": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:medium_oak_lantern"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "mine_with_campsite": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:mine_with_campsite"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "mud_brick_house_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:mud_brick_house_1"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "mushroom_pond": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:mushroom_pond"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "mushroom_statue": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:mushroom_statue"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "mushroom_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:mushroom_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "nether_devil": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:nether_devil"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "nether_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:nether_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "oak_log_pile": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:oak_log_pile"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "oak_tree": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:oak_tree"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "oak_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:oak_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ocean_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:ocean_tower"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "orange_stall": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:orange_stall"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "out_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:out_house"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "paths": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:paths"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "pile": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:pile"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "pink_stall": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:pink_stall"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "prismarine_house_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:prismarine_house_1"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "prismarine_house_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:prismarine_house_2"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "railway": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:railway"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "rare_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:rare_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "red_stall": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:red_stall"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "red_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:red_tower"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "rocky_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:rocky_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ruined_beacon": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:ruined_beacon"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "shed": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:shed"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_acacia_lantern": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_acacia_lantern"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_bamboo_lantern": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_bamboo_lantern"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_birch_lantern": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_birch_lantern"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_campfire_lantern": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_campfire_lantern"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_cherry_lantern": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_cherry_lantern"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_copper_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_copper_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_dark_oak_lantern": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_dark_oak_lantern"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_igloo": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_igloo"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_jungle_lantern": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_jungle_lantern"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_mangrove_lantern": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_mangrove_lantern"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_oak_lantern": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_oak_lantern"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_oak_pond": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_oak_pond"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_pillager_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_pillager_tower"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_ruin": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_ruin"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_ship"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_spruce_lantern": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_spruce_lantern"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_swamp_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_swamp_house"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_tower_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_tower_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:small_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "snowy_dog_hut": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:snowy_dog_hut"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "snowy_fossil": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:snowy_fossil"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "snowy_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:snowy_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "spruce_log_pile": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:spruce_log_pile"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "spruce_tree": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:spruce_tree"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "spruce_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:spruce_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "statue_ruins": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:statue_ruins"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "stone_fountain": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:stone_fountain"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "stone_pillars": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:stone_pillars"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "stone_rock": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:stone_rock"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "sunzi_gate": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:sunzi_gate"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "tall_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:tall_house"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "tree_monument": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:tree_monument"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "villager_statue": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:villager_statue"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "warped_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:warped_house"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "wheat_grain_bin": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:wheat_grain_bin"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "windmill": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:windmill"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "wooden_wheat_farm": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:wooden_wheat_farm"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "acacia_log_pile",
+      "acacia_tree",
+      "acacia_well",
+      "azelea_house",
+      "barn",
+      "beach_bar",
+      "bee_dome",
+      "bench",
+      "big_oak_tree",
+      "birch_log_pile",
+      "birch_tree",
+      "birch_well",
+      "blue_stall",
+      "boulder",
+      "campsite",
+      "cart",
+      "cartographer_tower",
+      "castle_ruins",
+      "cathedral",
+      "cherry_tree",
+      "crimson_enchanting_table",
+      "crystal",
+      "dark_oak_log_pile",
+      "dark_oak_tree",
+      "dark_oak_well",
+      "dead_tree_acacia",
+      "dead_tree_birch",
+      "dead_tree_cherry",
+      "dead_tree_dark_oak",
+      "dead_tree_jungle",
+      "dead_tree_mangrove",
+      "dead_tree_oak",
+      "dead_tree_spruce",
+      "deepslate_house",
+      "desert_house",
+      "desert_pump",
+      "desert_well",
+      "diorite_and_deepslate_house",
+      "diorite_tower",
+      "duck",
+      "fire_camp",
+      "floating_islands",
+      "flower_hole",
+      "fox_hut",
+      "gallows",
+      "haystack",
+      "horse_campsite",
+      "horse_pen",
+      "house",
+      "jungle_log_pile",
+      "jungle_palm_tree",
+      "jungle_tower",
+      "jungle_tree",
+      "jungle_well",
+      "lamp_chest",
+      "large_cart_1",
+      "large_cart_2",
+      "large_floating_island",
+      "large_mushroom",
+      "large_warped_tower",
+      "lecturn_garden",
+      "lil_house",
+      "log_ruin",
+      "medium_bamboo_cart",
+      "medium_igloo_1",
+      "medium_igloo_2",
+      "medium_oak_lantern",
+      "mine_with_campsite",
+      "mud_brick_house_1",
+      "mushroom_pond",
+      "mushroom_statue",
+      "mushroom_well",
+      "nether_devil",
+      "nether_well",
+      "oak_log_pile",
+      "oak_tree",
+      "oak_well",
+      "ocean_tower",
+      "orange_stall",
+      "out_house",
+      "paths",
+      "pile",
+      "pink_stall",
+      "prismarine_house_1",
+      "prismarine_house_2",
+      "railway",
+      "rare_well",
+      "red_stall",
+      "red_tower",
+      "rocky_well",
+      "ruined_beacon",
+      "shed",
+      "small_acacia_lantern",
+      "small_bamboo_lantern",
+      "small_birch_lantern",
+      "small_campfire_lantern",
+      "small_cherry_lantern",
+      "small_copper_well",
+      "small_dark_oak_lantern",
+      "small_igloo",
+      "small_jungle_lantern",
+      "small_mangrove_lantern",
+      "small_oak_lantern",
+      "small_oak_pond",
+      "small_pillager_tower",
+      "small_ruin",
+      "small_ship",
+      "small_spruce_lantern",
+      "small_swamp_house",
+      "small_tower_well",
+      "small_well",
+      "snowy_dog_hut",
+      "snowy_fossil",
+      "snowy_well",
+      "spruce_log_pile",
+      "spruce_tree",
+      "spruce_well",
+      "statue_ruins",
+      "stone_fountain",
+      "stone_pillars",
+      "stone_rock",
+      "sunzi_gate",
+      "tall_house",
+      "tree_monument",
+      "villager_statue",
+      "warped_house",
+      "well",
+      "wheat_grain_bin",
+      "windmill",
+      "wooden_wheat_farm"
+    ]
+  ]
+}

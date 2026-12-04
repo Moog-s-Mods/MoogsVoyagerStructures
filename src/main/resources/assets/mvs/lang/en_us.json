@@ -15,5 +15,19 @@
   "filled_map.mvs.treasure_hunter_s_map": "Treasure Hunter's Map",
   "filled_map.mvs.pillager_map": "Pillager Map",
   "filled_map.mvs.fisherman_s_chart": "Fisherman's Chart",
-  "filled_map.mvs.large_floating_island_map": "Large Floating Island Map"
+  "filled_map.mvs.large_floating_island_map": "Large Floating Island Map",
+  "advancements.mvs.root.title": "Moog's Voyager Structures",
+  "advancements.mvs.root.description": "Discover one of Moog's Voyager Structures",
+  "advancements.mvs.cartographer_tower.title": "Map quest",
+  "advancements.mvs.cartographer_tower.description": "Climb the Cartographer's Tower",
+  "advancements.mvs.cathedral.title": "Holy moly",
+  "advancements.mvs.cathedral.description": "Find the Cathedral, as far from spawn as it gets",
+  "advancements.mvs.floating_islands.title": "Head in the clouds",
+  "advancements.mvs.floating_islands.description": "Discover the Floating Islands or the Large Floating Island",
+  "advancements.mvs.landmarks.title": "Well-travelled",
+  "advancements.mvs.landmarks.description": "Find the Cathedral, Crystal, Jungle Tower, Red Tower, Ocean Tower, Large Mushroom and Nether Devil",
+  "advancements.mvs.ocean_tower.title": "Sea-ing is believing",
+  "advancements.mvs.ocean_tower.description": "Reach the Ocean Tower past its guardians",
+  "advancements.mvs.duck.title": "What the duck",
+  "advancements.mvs.duck.description": "Find the Duck"
 }

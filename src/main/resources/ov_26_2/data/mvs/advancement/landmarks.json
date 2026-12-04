@@ -1,0 +1,174 @@
+{
+  "parent": "mvs:cartographer_tower",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": {
+      "translate": "advancements.mvs.landmarks.title",
+      "fallback": "Well-travelled"
+    },
+    "description": {
+      "translate": "advancements.mvs.landmarks.description",
+      "fallback": "Find the Cathedral, Crystal, Jungle Tower, Red Tower, Ocean Tower, Large Mushroom and Nether Devil"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "cathedral": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mvs:cathedral"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "crystal": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mvs:crystal"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "jungle_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mvs:jungle_tower"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "red_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mvs:red_tower"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ocean_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mvs:ocean_tower"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "large_mushroom": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mvs:large_mushroom"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "nether_devil": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mvs:nether_devil"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "cathedral"
+    ],
+    [
+      "crystal"
+    ],
+    [
+      "jungle_tower"
+    ],
+    [
+      "red_tower"
+    ],
+    [
+      "ocean_tower"
+    ],
+    [
+      "large_mushroom"
+    ],
+    [
+      "nether_devil"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

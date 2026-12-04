@@ -1,0 +1,43 @@
+{
+  "parent": "mvs:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:feather"
+    },
+    "title": {
+      "translate": "advancements.mvs.duck.title",
+      "fallback": "What the duck"
+    },
+    "description": {
+      "translate": "advancements.mvs.duck.description",
+      "fallback": "Find the Duck"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "duck": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mvs:duck"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "duck"
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "parent": "mvs:cartographer_tower",
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "translate": "advancements.mvs.floating_islands.title",
+      "fallback": "Head in the clouds"
+    },
+    "description": {
+      "translate": "advancements.mvs.floating_islands.description",
+      "fallback": "Discover the Floating Islands or the Large Floating Island"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "floating_islands": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mvs:floating_islands"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "large_floating_island": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mvs:large_floating_island"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "floating_islands",
+      "large_floating_island"
+    ]
+  ]
+}
