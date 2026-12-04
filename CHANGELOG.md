@@ -10,6 +10,7 @@
   - Book chests in houses can hold a map to the Cartographer Tower
   - Rich houses can hold a map to the Crystal, pillager chests one to the Red Tower, ponds one to the Ocean Tower, the Ocean Tower's treasure one to the Jungle Tower, and the Cathedral's rare chests one to the Large Floating Island
 - The railway station now has track running out from both ends, standing on wooden pillars where it crosses water
+- Added advancements for finding Voyager Structures landmarks, from the Cartographer's Tower and the Cathedral to the Ocean Tower and the floating islands
 
 ### Fixed
 - Enchanted loot in some chests can now roll treasure enchantments such as Mending, as it does on newer versions
@@ -26,7 +27,7 @@
 - The large warped tower no longer generates on steep hillsides
 
 ### Changed
-- Now requires Moog's Structure Lib 4.0.0 or newer
+- Now requires Moog's Structure Lib 4.1.0 or newer
 - The floating island, the large warped tower and the benches now have themed loot
 - Prismarine houses now generate on any land, not only beaches
 
