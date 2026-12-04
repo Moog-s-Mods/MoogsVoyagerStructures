@@ -1,0 +1,41 @@
+{
+  "parent": "mvs:cartographer_tower",
+  "display": {
+    "icon": {
+      "item": "minecraft:bell",
+      "id": "minecraft:bell"
+    },
+    "title": {
+      "translate": "advancements.mvs.cathedral.title",
+      "fallback": "Holy moly"
+    },
+    "description": {
+      "translate": "advancements.mvs.cathedral.description",
+      "fallback": "Find the Cathedral, as far from spawn as it gets"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "cathedral": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mvs:cathedral",
+            "structures": [
+              "mvs:cathedral"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "cathedral"
+    ]
+  ]
+}

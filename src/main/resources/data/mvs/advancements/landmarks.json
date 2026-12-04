@@ -1,0 +1,140 @@
+{
+  "parent": "mvs:cartographer_tower",
+  "display": {
+    "icon": {
+      "item": "minecraft:nether_star",
+      "id": "minecraft:nether_star"
+    },
+    "title": {
+      "translate": "advancements.mvs.landmarks.title",
+      "fallback": "Well-travelled"
+    },
+    "description": {
+      "translate": "advancements.mvs.landmarks.description",
+      "fallback": "Find the Cathedral, Crystal, Jungle Tower, Red Tower, Ocean Tower, Large Mushroom and Nether Devil"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "cathedral": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mvs:cathedral",
+            "structures": [
+              "mvs:cathedral"
+            ]
+          }
+        }
+      }
+    },
+    "crystal": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mvs:crystal",
+            "structures": [
+              "mvs:crystal"
+            ]
+          }
+        }
+      }
+    },
+    "jungle_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mvs:jungle_tower",
+            "structures": [
+              "mvs:jungle_tower"
+            ]
+          }
+        }
+      }
+    },
+    "red_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mvs:red_tower",
+            "structures": [
+              "mvs:red_tower"
+            ]
+          }
+        }
+      }
+    },
+    "ocean_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mvs:ocean_tower",
+            "structures": [
+              "mvs:ocean_tower"
+            ]
+          }
+        }
+      }
+    },
+    "large_mushroom": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mvs:large_mushroom",
+            "structures": [
+              "mvs:large_mushroom"
+            ]
+          }
+        }
+      }
+    },
+    "nether_devil": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mvs:nether_devil",
+            "structures": [
+              "mvs:nether_devil"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "cathedral"
+    ],
+    [
+      "crystal"
+    ],
+    [
+      "jungle_tower"
+    ],
+    [
+      "red_tower"
+    ],
+    [
+      "ocean_tower"
+    ],
+    [
+      "large_mushroom"
+    ],
+    [
+      "nether_devil"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

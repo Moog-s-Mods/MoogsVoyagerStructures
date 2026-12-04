@@ -1,0 +1,41 @@
+{
+  "parent": "mvs:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:prismarine_shard",
+      "id": "minecraft:prismarine_shard"
+    },
+    "title": {
+      "translate": "advancements.mvs.ocean_tower.title",
+      "fallback": "Sea-ing is believing"
+    },
+    "description": {
+      "translate": "advancements.mvs.ocean_tower.description",
+      "fallback": "Reach the Ocean Tower past its guardians"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ocean_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mvs:ocean_tower",
+            "structures": [
+              "mvs:ocean_tower"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ocean_tower"
+    ]
+  ]
+}
